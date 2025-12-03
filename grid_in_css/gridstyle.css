@@ -1,0 +1,118 @@
+
+.grid{
+    display:grid;
+    margin: 100px;
+    padding: 10px;
+    grid-template-columns:repeat(6,50px) ;
+    grid-template-rows: repeat(5,50px);
+    grid-gap:1px;
+    
+}
+
+.item1{
+    border: 10px solid yellow;
+    background-color:yellow;
+    grid-row: span 2;
+}
+
+.item2{
+    border: 10px solid rosybrown;
+    background-color:rosybrown;
+}
+
+.item3{
+    border: 10px solid blueviolet;
+    background-color:blueviolet;
+    grid-column: span 2;
+}
+
+.item4{
+    border: 10px solid blue;
+    background-color:blue;
+}
+
+.item5{
+    border: 10px solid bisque;
+    background-color:bisque;
+    grid-row: span 5;
+}
+
+.item6{
+    border: 10px solid skyblue;
+    background-color:skyblue;
+    grid-row: span 2;
+}
+
+.item7{
+    border: 10px solid royalblue;
+    background-color:royalblue;
+}
+
+.item8{
+    border: 10px solid brown;
+    background-color:brown;
+}
+
+.item9{
+    border: 10px solid khaki;
+    background-color:khaki;
+    grid-row: span 2;
+}
+
+.item10{
+    border: 10px solid greenyellow;
+    background-color:greenyellow;
+}
+
+.item11{
+    border: 10px solid gold;
+    background-color:gold;
+}
+
+.item12{
+    border: 10px solid goldenrod;
+    background-color:goldenrod;
+}
+
+.item13{
+    border: 10px solid peru;
+    background-color:peru;
+    grid-row: span 2;
+}
+
+.item14{
+    border: 10px solid plum;
+    background-color:plum;
+}
+
+.item15{
+    border: 10px solid mediumaquamarine;
+    background-color:mediumaquamarine;
+}
+
+.item16{
+    border: 10px solid mediumvioletred;
+    background-color:mediumvioletred;
+    grid-column: span 2;
+}
+
+.item17{
+    border: 10px solid fuchsia;
+    background-color:fuchsia;
+}
+
+.item18{
+    border: 10px solid rebeccapurple;
+    background-color:rebeccapurple;
+}
+
+.item19{
+    border: 10px solid lavender;
+    background-color:lavender;
+}
+
+.item20{
+    border: 10px solid darkorange;
+    background-color:darkorange;
+}
+
